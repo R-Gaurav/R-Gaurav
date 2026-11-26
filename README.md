@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 
 # Ramashish Gaurav
 
-Currently a Ph.D. candidate at Virginia Tech, USA. I conduct research in the field of Spiking Networks and Neuromorphic Computing. Do visit my blog at: [https://r-gaurav.github.io/](https://r-gaurav.github.io/). You can call me **Ram** (`a` as in `calm`) -- if my first name is difficult to pronounce. 
+Currently a Postdoctoral Research Associate in the [Relativistic Nuclear Physics](https://www.ornl.gov/relativistic-nuclear-physics/) group at the Oak Ridge National Laboratory (ORNL). I build Spiking Neural Network architectures and neuromorphic systems for scientific discovery in the High Energy Physics research domain. Do visit my blog at: [https://r-gaurav.github.io/](https://r-gaurav.github.io/). You can call me **Ram** (`a` as in `calm`) -- if my first name is difficult to pronounce. 
 
 To learn more about my research work, please visit [my Google Scholar profile.](https://scholar.google.co.in/citations?user=wcTHd4gAAAAJ&hl=en). 
 
